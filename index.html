@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ひとり4事業OS — 図解一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #0d1117;
+    color: #e6edf3;
+    font-family: 'Noto Sans JP', sans-serif;
+    padding: 60px 40px 80px;
+  }
+  .wrap { max-width: 1400px; margin: 0 auto; }
+  h1 { font-size: 40px; font-weight: 900; margin-bottom: 10px; }
+  h1 span { color: #f0a541; }
+  .lead { color: #8b949e; font-size: 18px; margin-bottom: 48px; }
+  .thumbs {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 32px;
+  }
+  .thumb {
+    display: block;
+    background: #161b22;
+    border-radius: 14px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    border: 1px solid #21262d;
+    transition: transform .15s ease, border-color .15s ease;
+  }
+  .thumb:hover { transform: translateY(-4px); border-color: var(--c); }
+  .thumb img {
+    width: 100%;
+    aspect-ratio: 1600 / 2100;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    background: #0d1117;
+  }
+  .thumb .meta { padding: 20px 24px 24px; border-top: 4px solid var(--c); }
+  .thumb .series { font-size: 13px; font-weight: 700; letter-spacing: .15em; color: var(--c); margin-bottom: 6px; }
+  .thumb .name { font-size: 20px; font-weight: 900; margin-bottom: 4px; }
+  .thumb .desc { font-size: 14px; color: #8b949e; }
+  .png-link { font-size: 13px; margin-top: 10px; }
+  .png-link a { color: var(--c); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>ひとり4事業OS <span>図解シリーズ</span></h1>
+  <p class="lead">X(Twitter)投稿用インフォグラフィック 全5枚。サムネイルをクリックでHTML版を表示。</p>
+
+  <div class="thumbs">
+
+    <a class="thumb" href="00_head_office.html" style="--c:#f0a541;">
+      <img src="00_head_office.png" alt="SERIES 00 総合版" loading="lazy">
+      <div class="meta">
+        <div class="series">SERIES 00</div>
+        <div class="name">総合版「ひとり4事業OS」</div>
+        <div class="desc">人を雇わずに、4つの事業を回す。</div>
+        <div class="png-link"><a href="00_head_office.png">PNG版を開く</a></div>
+      </div>
+    </a>
+
+    <a class="thumb" href="01_ace_web.html" style="--c:#58a6ff;">
+      <img src="01_ace_web.png" alt="SERIES 01 ACE&WEB版" loading="lazy">
+      <div class="meta">
+        <div class="series">SERIES 01</div>
+        <div class="name">ACE&amp;WEB版「新規受注OS」</div>
+        <div class="desc">営業マンを雇わずに、受注が増える仕組み。</div>
+        <div class="png-link"><a href="01_ace_web.png">PNG版を開く</a></div>
+      </div>
+    </a>
+
+    <a class="thumb" href="02_adico_pm.html" style="--c:#bc8cff;">
+      <img src="02_adico_pm.png" alt="SERIES 02 Adico PM版" loading="lazy">
+      <div class="meta">
+        <div class="series">SERIES 02</div>
+        <div class="name">Adico版「ひとりPM OS」</div>
+        <div class="desc">客とエンジニアの間で、すり減らない。</div>
+        <div class="png-link"><a href="02_adico_pm.png">PNG版を開く</a></div>
+      </div>
+    </a>
+
+    <a class="thumb" href="03_laundry_plus.html" style="--c:#39d2c0;">
+      <img src="03_laundry_plus.png" alt="SERIES 03 Laundry Plus版" loading="lazy">
+      <div class="meta">
+        <div class="series">SERIES 03</div>
+        <div class="name">Laundry Plus版「店舗自動運転OS」</div>
+        <div class="desc">現地にいなくても、店が回る。</div>
+        <div class="png-link"><a href="03_laundry_plus.png">PNG版を開く</a></div>
+      </div>
+    </a>
+
+    <a class="thumb" href="04_irasshai.html" style="--c:#e85d4a;">
+      <img src="04_irasshai.png" alt="SERIES 04 Irasshai版" loading="lazy">
+      <div class="meta">
+        <div class="series">SERIES 04</div>
+        <div class="name">Irasshai版「リニューアルOS」</div>
+        <div class="desc">日本食レストランを、デリバリー主軸に作り直す。</div>
+        <div class="png-link"><a href="04_irasshai.png">PNG版を開く</a></div>
+      </div>
+    </a>
+
+  </div>
+</div>
+</body>
+</html>
